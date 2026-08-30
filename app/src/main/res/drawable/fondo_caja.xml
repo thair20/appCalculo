@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- Fondo translúcido claro para que se lea bien el texto -->
+    <solid android:color="#E6FFFFFF" />
+
+    <!-- Esquinas redondeadas -->
+    <corners android:radius="14dp" />
+
+    <!-- Borde amarillo brillante que combina con Pikachu y resalta con el fondo -->
+    <stroke
+        android:width="2dp"
+        android:color="#FFD700" />
+
+    <!-- Margen interno -->
+    <padding
+        android:left="12dp"
+        android:right="12dp"
+        android:top="10dp"
+        android:bottom="10dp" />
+</shape>
